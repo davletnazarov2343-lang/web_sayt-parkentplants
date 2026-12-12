@@ -1,4 +1,12 @@
-import { Sparkles, Calendar, Package, Tag, CheckCircle } from "lucide-react";
+import Link from "next/link";
+import {
+  Sparkles,
+  Calendar,
+  Package,
+  Tag,
+  CheckCircle,
+  ArrowRight,
+} from "lucide-react";
 import { getTranslations, getMessages } from "next-intl/server";
 import {
   GRAPE_VARIETIES,
@@ -44,6 +52,10 @@ export async function GrapeVarietyCards({ locale }: Props) {
   const t = await getTranslations({
     locale,
     namespace: "saplings.featuredVarieties",
+  });
+  const tLanding = await getTranslations({
+    locale,
+    namespace: "featuredVarieties",
   });
   const messages = (await getMessages({ locale })) as unknown as {
     saplings: { featuredVarieties: FeaturedVarietiesMessages };
@@ -166,6 +178,17 @@ export async function GrapeVarietyCards({ locale }: Props) {
                   )}
                 </dl>
 
+                {/* Nav lendingiga havola (bo'lsa) */}
+                {variety.landingHref && (
+                  <Link
+                    href={`/${locale}${variety.landingHref}`}
+                    className="mt-5 inline-flex items-center gap-1.5 self-start text-sm font-semibold text-forest-700 transition-colors hover:text-forest-900"
+                  >
+                    {tLanding("cta")}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                )}
+
                 {/* CTA */}
                 <TrackedContactLink
                   event="contact_telegram"
@@ -174,7 +197,7 @@ export async function GrapeVarietyCards({ locale }: Props) {
                   href={TELEGRAM_ORDER_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center justify-center gap-2 rounded-md bg-forest-700 px-4 py-3 text-sm font-bold text-cream transition-colors hover:bg-forest-900"
+                  className={`${variety.landingHref ? "mt-3" : "mt-5"} inline-flex items-center justify-center gap-2 rounded-md bg-forest-700 px-4 py-3 text-sm font-bold text-cream transition-colors hover:bg-forest-900`}
                 >
                   🍇 {featured.labels.orderTelegram}
                 </TrackedContactLink>

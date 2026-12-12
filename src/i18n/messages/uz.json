@@ -40,6 +40,56 @@
     "carouselPrev": "Oldingi navlar",
     "carouselNext": "Keyingi navlar",
     "items": {
+      "crimson-seedless": {
+        "name": "Crimson Seedless",
+        "tagline": "Jahon bozorida eng keng tarqalgan qizil urug'siz xo'raki uzum navlaridan biri.",
+        "chips": [
+          "Sentyabr",
+          "Brix 17–20 %",
+          "25–30 t/ga"
+        ],
+        "imageAlt": "Crimson Seedless shingili tokda — cho'zinchoq pushti-qizil donalar"
+      },
+      "red-globe": {
+        "name": "Red Globe",
+        "tagline": "Dunyoda eng keng tarqalgan urug'li qizil xo'raki uzum navlaridan biri.",
+        "chips": [
+          "Avgust oxiri–sentyabr",
+          "Dona 12–15 g",
+          "25–30 t/ga"
+        ],
+        "imageAlt": "Red Globe shingili tokda — konussimon shingil, yirik dumaloq donalar"
+      },
+      "autumn-royal": {
+        "name": "Autumn Royal",
+        "tagline": "Urug'siz qora xo'raki uzumlar orasida donasi eng yirik navlardan biri.",
+        "chips": [
+          "Avgust oxiri – sentyabr",
+          "Dona 8–9 g",
+          "25–30 t/ga"
+        ],
+        "imageAlt": "Autumn Royal shingili tokda — to'q ko'k-qora cho'zinchoq donalar"
+      },
+      "princess": {
+        "name": "Princess",
+        "tagline": "Muskat ta'mli, yirik donali oq urug'siz xo'raki uzum.",
+        "chips": [
+          "Avgustning ikkinchi yarmi",
+          "Brix 16–18 %",
+          "25–30 t/ga"
+        ],
+        "imageAlt": "Princess shingili tokda — oq-yashil cho'zinchoq donalar"
+      },
+      "avatar": {
+        "name": "Avatar",
+        "tagline": "Cho'zinchoq, barmoqsimon donali to'q ko'k-qora urug'siz uzum — ichki bozorda eng qimmat navlardan biri.",
+        "chips": [
+          "Avgust",
+          "Brix 18–24 %",
+          "25–30 t/ga"
+        ],
+        "imageAlt": "Avatar shingili tokda — to'q ko'k-qora barmoqsimon donalar"
+      },
       "golden-delicious": {
         "name": "Golden Delicious",
         "tagline": "O'zbek xalqining sevimli olmasi: shirin, nordonligi yo'q, asal aromatli.",
@@ -1609,6 +1659,566 @@
       ]
     },
     "formTitle": "Golden Delicious ko'chatiga so'rov qoldiring",
+    "stickyBar": {
+      "call": "Qo'ng'iroq",
+      "telegram": "Telegram",
+      "order": "Buyurtma"
+    }
+  },
+  "crimsonSeedlessPage": {
+    "metaTitle": "Crimson Seedless uzum ko'chati sotib olish",
+    "metaDescription": "Crimson Seedless uzum ko'chati: Jahon bozorida eng keng tarqalgan qizil urug'siz xo'raki uzum navlaridan biri. Hosildorlik 25–30 t/ga, shingil 650 g – 1 kg.",
+    "breadcrumb": "Crimson Seedless",
+    "eyebrow": "Premium segment · Eksportbop nav",
+    "title": "Crimson Seedless",
+    "lead": "Jahon bozorida eng keng tarqalgan qizil urug'siz xo'raki uzum navlaridan biri.",
+    "ctaCall": "Qo'ng'iroq qilish",
+    "ctaTelegram": "Telegramdan yozish",
+    "specs": {
+      "title": "Nav xususiyatlari",
+      "rows": [
+        {
+          "label": "Nomi",
+          "value": "Crimson Seedless"
+        },
+        {
+          "label": "Hosildorlik",
+          "value": "25–30 t/ga"
+        },
+        {
+          "label": "Shingil og'irligi",
+          "value": "650 g – 1 kg"
+        },
+        {
+          "label": "Shirinlik (Brix)",
+          "value": "17–20 %"
+        },
+        {
+          "label": "Dona og'irligi",
+          "value": "5–8 g"
+        },
+        {
+          "label": "Pishish muddati",
+          "value": "Sentyabr"
+        },
+        {
+          "label": "Urug'",
+          "value": "Urug'siz"
+        },
+        {
+          "label": "Changlanishi",
+          "value": "O'zidan changlanadi"
+        },
+        {
+          "label": "Asosiy bozorlar",
+          "value": "Rossiya, MDH davlatlari, Yevropa Ittifoqi, Yaqin Sharq va Fors ko'rfazi"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "Nega eksportga yaxshi sotiladi?",
+      "items": [
+        {
+          "title": "Urug'siz",
+          "text": "Premium savdo tarmoqlari aynan urug'siz uzumni tanlaydi."
+        },
+        {
+          "title": "Yirik va chiroyli shingil",
+          "text": "Donalari cho'zinchoq, yaltiroq pushti-qizil — vitrinada tez sotiladi."
+        },
+        {
+          "title": "Qattiq, qarsillaydigan et",
+          "text": "Eti zich va qarsillaydi, po'sti mustahkam — qadoqlash va tashishda ezilmaydi, to'kilmaydi."
+        },
+        {
+          "title": "Yuqori hosildorlik",
+          "text": "Gektaridan 25–30 tonna. O'zidan changlanadi."
+        },
+        {
+          "title": "Uzoqqa yetib boradi",
+          "text": "Rossiya, Yevropa va Fors ko'rfazigacha sifatini yo'qotmay yetib boradi. Kechpishar — yozgi uzum tugaganda chiqadi."
+        }
+      ]
+    },
+    "gallery": {
+      "alt1": "Crimson Seedless shingili tokda — cho'zinchoq pushti-qizil donalar",
+      "alt2": "Crimson Seedless shingili barglar orasida — pushti-qizil donalar",
+      "alt3": "Crimson Seedless donalari yaqin planda — cho'zinchoq pushti-qizil uzum",
+      "alt4": "Crimson Seedless uzumi yashikda — yig'ib olingan shingillar"
+    },
+    "faq": {
+      "title": "Ko'p beriladigan savollar",
+      "items": [
+        {
+          "q": "Crimson Seedless qachon pishadi?",
+          "a": "Sentyabr oyida. Kechpishar — yozgi uzum tugaganda chiqadi."
+        },
+        {
+          "q": "Crimson Seedless urug'siz uzummi?",
+          "a": "Ha, bu qizil urug'siz xo'raki uzum navi."
+        },
+        {
+          "q": "Hosildorligi qancha?",
+          "a": "Gektaridan 25–30 tonna. O'zidan changlanadi."
+        },
+        {
+          "q": "Shingil va dona og'irligi qancha?",
+          "a": "Shingil 650 g – 1 kg, dona 5–8 g. Shirinligi 17–20 % (Brix)."
+        },
+        {
+          "q": "Asosiy bozorlari qaysilar?",
+          "a": "Rossiya, MDH davlatlari, Yevropa Ittifoqi, Yaqin Sharq va Fors ko'rfazi."
+        }
+      ]
+    },
+    "formTitle": "Crimson Seedless ko'chatiga so'rov qoldiring",
+    "stickyBar": {
+      "call": "Qo'ng'iroq",
+      "telegram": "Telegram",
+      "order": "Buyurtma"
+    }
+  },
+  "redGlobePage": {
+    "metaTitle": "Red Globe uzum ko'chati sotib olish",
+    "metaDescription": "Red Globe uzum ko'chati: Dunyoda eng keng tarqalgan urug'li qizil xo'raki uzum navlaridan biri. Hosildorlik 25–30 t/ga, shingil 650 g – 1 kg.",
+    "breadcrumb": "Red Globe",
+    "eyebrow": "Gigant donali · Eksportbop nav",
+    "title": "Red Globe",
+    "lead": "Dunyoda eng keng tarqalgan urug'li qizil xo'raki uzum navlaridan biri.",
+    "ctaCall": "Qo'ng'iroq qilish",
+    "ctaTelegram": "Telegramdan yozish",
+    "specs": {
+      "title": "Nav xususiyatlari",
+      "rows": [
+        {
+          "label": "Nomi",
+          "value": "Red Globe"
+        },
+        {
+          "label": "Bir dona og'irligi",
+          "value": "12–15 g"
+        },
+        {
+          "label": "Shingil og'irligi",
+          "value": "650 g – 1 kg"
+        },
+        {
+          "label": "Hosildorlik",
+          "value": "25–30 t/ga"
+        },
+        {
+          "label": "Dona diametri",
+          "value": "24–28 mm"
+        },
+        {
+          "label": "Pishish muddati",
+          "value": "Avgust oxiri–sentyabr"
+        },
+        {
+          "label": "Urug'",
+          "value": "Urug'li"
+        },
+        {
+          "label": "Changlanishi",
+          "value": "O'zidan changlanadi"
+        },
+        {
+          "label": "Asosiy bozorlar",
+          "value": "Rossiya, Xitoy va Janubi-Sharqiy Osiyo, Fors ko'rfazi davlatlari, Yevropa"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "Nega eksportga yaxshi sotiladi?",
+      "items": [
+        {
+          "title": "Gigant donalar",
+          "text": "Donalari sharsimon, diametri 24–28 mm, og'irligi 12–15 g. Yirikligi bilan xaridor e'tiborini birinchi tortadi."
+        },
+        {
+          "title": "Katta va chiroyli shingil",
+          "text": "Shingil 650 g – 1 kg, konussimon. To'q pushti-qizil rang va mum g'ubor — premium tovar ko'rinishi."
+        },
+        {
+          "title": "Go'shtdor, qarsillaydigan et",
+          "text": "Eti zich, go'shtdor va sersharbat, qarsillaydi. Qadoqlash va tashishda ezilmaydi."
+        },
+        {
+          "title": "Juda yuqori hosildorlik",
+          "text": "Yaxshi agrotexnikada gektaridan 25–30 tonna. O'zidan changlanadi."
+        },
+        {
+          "title": "Uzoqqa yetib boradi",
+          "text": "Donalar bandga juda mahkam birikkan — dengiz konteyneri va furalarda to'kilmaydi, ezilmaydi."
+        }
+      ]
+    },
+    "gallery": {
+      "alt1": "Red Globe shingili tokda — konussimon shingil, yirik dumaloq donalar",
+      "alt2": "Red Globe shingili tokda — pushti-qizil yirik donalar",
+      "alt3": "Red Globe shingillari tok shoxida — yirik pushti-qizil donalar"
+    },
+    "faq": {
+      "title": "Ko'p beriladigan savollar",
+      "items": [
+        {
+          "q": "Red Globe qachon pishadi?",
+          "a": "Avgust oxiri–sentyabr oylarida."
+        },
+        {
+          "q": "Red Globe urug'siz uzummi?",
+          "a": "Yo'q, bu urug'li qizil xo'raki uzum navi."
+        },
+        {
+          "q": "Dona qanchalik katta?",
+          "a": "Donalari sharsimon, diametri 24–28 mm, og'irligi 12–15 g."
+        },
+        {
+          "q": "Hosildorligi qancha?",
+          "a": "Yaxshi agrotexnikada gektaridan 25–30 tonna. O'zidan changlanadi."
+        },
+        {
+          "q": "Tashish paytida to'kilmaydimi?",
+          "a": "Donalar bandga juda mahkam birikkan — dengiz konteyneri va furalarda to'kilmaydi, ezilmaydi."
+        }
+      ]
+    },
+    "formTitle": "Red Globe ko'chatiga so'rov qoldiring",
+    "stickyBar": {
+      "call": "Qo'ng'iroq",
+      "telegram": "Telegram",
+      "order": "Buyurtma"
+    }
+  },
+  "autumnRoyalPage": {
+    "metaTitle": "Autumn Royal uzum ko'chati sotib olish",
+    "metaDescription": "Autumn Royal uzum ko'chati: Urug'siz qora xo'raki uzumlar orasida donasi eng yirik navlardan biri. Hosildorlik 25–30 t/ga, shingil 650 g – 1 kg.",
+    "breadcrumb": "Autumn Royal",
+    "eyebrow": "Premium segment · Eksportbop nav",
+    "title": "Autumn Royal",
+    "lead": "Urug'siz qora xo'raki uzumlar orasida donasi eng yirik navlardan biri.",
+    "ctaCall": "Qo'ng'iroq qilish",
+    "ctaTelegram": "Telegramdan yozish",
+    "specs": {
+      "title": "Nav xususiyatlari",
+      "rows": [
+        {
+          "label": "Nomi",
+          "value": "Autumn Royal"
+        },
+        {
+          "label": "Hosildorlik",
+          "value": "25–30 t/ga"
+        },
+        {
+          "label": "Shingil og'irligi",
+          "value": "650 g – 1 kg"
+        },
+        {
+          "label": "Dona og'irligi",
+          "value": "8–9 g"
+        },
+        {
+          "label": "Dona diametri",
+          "value": "20–22 mm"
+        },
+        {
+          "label": "Pishish muddati",
+          "value": "Avgust oxiri – sentyabr"
+        },
+        {
+          "label": "Urug'",
+          "value": "Urug'siz"
+        },
+        {
+          "label": "Royalti",
+          "value": "Royalti to'lanmaydi"
+        },
+        {
+          "label": "Asosiy bozorlar",
+          "value": "Rossiya, MDH davlatlari, Ichki bozor (premium)"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "Nega eksportga yaxshi sotiladi?",
+      "items": [
+        {
+          "title": "Urug'siz",
+          "text": "Premium savdo tarmoqlari aynan urug'siz uzumni tanlaydi."
+        },
+        {
+          "title": "Tabiiy yirik dona",
+          "text": "Donasi tabiiy holda 20–22 mm (8–9 gramm), cho'zinchoq-oval, to'q binafsha-qora — gibberellinsiz ham yirik bo'ladi."
+        },
+        {
+          "title": "Qattiq, qarsillaydigan et",
+          "text": "Eti zich va qarsillaydi, shakari yuqori."
+        },
+        {
+          "title": "Serhosil",
+          "text": "Gektaridan 25–30 tonna."
+        },
+        {
+          "title": "Erkin nav, kam xarajat",
+          "text": "Royalti to'lanmaydi. Donani yiriklashtirish uchun qo'shimcha ishlov deyarli talab qilinmaydi."
+        }
+      ]
+    },
+    "gallery": {
+      "alt1": "Autumn Royal shingili tokda — to'q ko'k-qora cho'zinchoq donalar",
+      "alt2": "Autumn Royal shingili barglar orasida — yirik to'q binafsha-qora donalar",
+      "alt3": "Autumn Royal donalari yaqin planda — to'q ko'k-binafsha uzum",
+      "alt4": "Autumn Royal yirik donalari yaqin planda — to'q binafsha-qora uzum"
+    },
+    "faq": {
+      "title": "Ko'p beriladigan savollar",
+      "items": [
+        {
+          "q": "Autumn Royal qachon pishadi?",
+          "a": "Avgust oxiri – sentyabr oylarida."
+        },
+        {
+          "q": "Autumn Royal urug'siz uzummi?",
+          "a": "Ha. Premium savdo tarmoqlari aynan urug'siz uzumni tanlaydi."
+        },
+        {
+          "q": "Dona qanchalik yirik?",
+          "a": "Donasi tabiiy holda 20–22 mm (8–9 gramm), cho'zinchoq-oval, to'q binafsha-qora — gibberellinsiz ham yirik bo'ladi."
+        },
+        {
+          "q": "Hosildorligi qancha?",
+          "a": "Gektaridan 25–30 tonna."
+        },
+        {
+          "q": "Royalti to'lash kerakmi?",
+          "a": "Yo'q, royalti to'lanmaydi. Donani yiriklashtirish uchun qo'shimcha ishlov deyarli talab qilinmaydi."
+        }
+      ]
+    },
+    "formTitle": "Autumn Royal ko'chatiga so'rov qoldiring",
+    "stickyBar": {
+      "call": "Qo'ng'iroq",
+      "telegram": "Telegram",
+      "order": "Buyurtma"
+    }
+  },
+  "princessPage": {
+    "metaTitle": "Princess uzum ko'chati sotib olish",
+    "metaDescription": "Princess uzum ko'chati: Muskat ta'mli, yirik donali oq urug'siz xo'raki uzum. Hosildorlik 25–30 t/ga, shingil 650 g – 1 kg.",
+    "breadcrumb": "Princess",
+    "eyebrow": "Premium segment · Urug'siz oq nav",
+    "title": "Princess",
+    "lead": "Muskat ta'mli, yirik donali oq urug'siz xo'raki uzum.",
+    "ctaCall": "Qo'ng'iroq qilish",
+    "ctaTelegram": "Telegramdan yozish",
+    "specs": {
+      "title": "Nav xususiyatlari",
+      "rows": [
+        {
+          "label": "Nomi",
+          "value": "Princess"
+        },
+        {
+          "label": "Hosildorlik",
+          "value": "25–30 t/ga"
+        },
+        {
+          "label": "Shingil og'irligi",
+          "value": "650 g – 1 kg"
+        },
+        {
+          "label": "Shirinlik (Brix)",
+          "value": "16–18 %"
+        },
+        {
+          "label": "Dona og'irligi",
+          "value": "8–9 g"
+        },
+        {
+          "label": "Pishish muddati",
+          "value": "Avgustning ikkinchi yarmi"
+        },
+        {
+          "label": "Urug'",
+          "value": "Urug'siz"
+        },
+        {
+          "label": "Kelib chiqishi",
+          "value": "AQShda (USDA, 1999) Crimson Seedless ishtirokida yaratilgan nav"
+        },
+        {
+          "label": "Asosiy bozorlar",
+          "value": "Rossiya, MDH davlatlari, Ichki bozor"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "Nega bozorda yaxshi sotiladi?",
+      "items": [
+        {
+          "title": "Urug'siz oq uzum",
+          "text": "Oq rangli uzumlar dunyoda eng ko'p sotiladi. Princess ham shu oq uzumlar qatoriga kiradi."
+        },
+        {
+          "title": "Muskat ta'mi",
+          "text": "To'liq pishganda yengil muskat va gul ifori bor — xaridor ta'midan tanib oladi."
+        },
+        {
+          "title": "Yirik dona, qattiq et",
+          "text": "Donasi cho'zinchoq, eti qattiq."
+        },
+        {
+          "title": "Yuqori hosildorlik",
+          "text": "Gektaridan 25–30 tonna."
+        },
+        {
+          "title": "Crimson Seedless avlodi",
+          "text": "AQShda (USDA, 1999) Crimson Seedless ishtirokida yaratilgan nav."
+        }
+      ]
+    },
+    "gallery": {
+      "alt1": "Princess shingili tokda — oq-yashil cho'zinchoq donalar",
+      "alt2": "Princess donalari yaqin planda — yashil-sariq cho'zinchoq uzum",
+      "alt3": "Princess donalari yaqin planda — oq-yashil uzum",
+      "alt4": "Princess shingili barglar bilan — oq-yashil yirik donalar"
+    },
+    "faq": {
+      "title": "Ko'p beriladigan savollar",
+      "items": [
+        {
+          "q": "Princess qachon pishadi?",
+          "a": "Avgustning ikkinchi yarmida."
+        },
+        {
+          "q": "Princess qanday ta'mga ega?",
+          "a": "To'liq pishganda yengil muskat va gul ifori bor."
+        },
+        {
+          "q": "Hosildorligi qancha?",
+          "a": "Gektaridan 25–30 tonna."
+        },
+        {
+          "q": "Princess qaysi navdan kelib chiqqan?",
+          "a": "AQShda (USDA, 1999) Crimson Seedless ishtirokida yaratilgan nav."
+        },
+        {
+          "q": "Asosiy bozorlari qaysilar?",
+          "a": "Rossiya, MDH davlatlari va ichki bozor."
+        }
+      ]
+    },
+    "formTitle": "Princess ko'chatiga so'rov qoldiring",
+    "stickyBar": {
+      "call": "Qo'ng'iroq",
+      "telegram": "Telegram",
+      "order": "Buyurtma"
+    }
+  },
+  "avatarPage": {
+    "metaTitle": "Avatar uzum ko'chati sotib olish",
+    "metaDescription": "Avatar uzum ko'chati: Cho'zinchoq, barmoqsimon donali to'q ko'k-qora urug'siz uzum — ichki bozorda eng qimmat navlardan biri.",
+    "breadcrumb": "Avatar",
+    "eyebrow": "Premium segment · Ichki bozor uchun",
+    "title": "Avatar",
+    "lead": "Cho'zinchoq, barmoqsimon donali to'q ko'k-qora urug'siz uzum — ichki bozorda eng qimmat navlardan biri.",
+    "ctaCall": "Qo'ng'iroq qilish",
+    "ctaTelegram": "Telegramdan yozish",
+    "specs": {
+      "title": "Nav xususiyatlari",
+      "rows": [
+        {
+          "label": "Nomi",
+          "value": "Avatar"
+        },
+        {
+          "label": "Dona og'irligi",
+          "value": "≈10 g"
+        },
+        {
+          "label": "Shingil og'irligi",
+          "value": "650 g – 1 kg"
+        },
+        {
+          "label": "Shirinlik (Brix)",
+          "value": "18–24 %"
+        },
+        {
+          "label": "Hosildorlik",
+          "value": "25–30 t/ga"
+        },
+        {
+          "label": "Pishish muddati",
+          "value": "Avgust"
+        },
+        {
+          "label": "Urug'",
+          "value": "Urug'siz"
+        },
+        {
+          "label": "Asosiy bozor",
+          "value": "O'zbekiston ichki bozori, premium segment"
+        }
+      ]
+    },
+    "advantages": {
+      "title": "Nega bozorda qimmat sotiladi?",
+      "items": [
+        {
+          "title": "Betakror shakl",
+          "text": "Donasi cho'zinchoq, naysimon, uchi botiq — peshtaxtada boshqa uzumlardan darhol ajralib turadi."
+        },
+        {
+          "title": "Urug'siz va juda shirin",
+          "text": "Shakari 18–24 % — oddiy qora uzumlardan shirinroq."
+        },
+        {
+          "title": "Qattiq, qarsillaydigan et",
+          "text": "Eti shunchalik zichki, donani qo'lda ikkiga sindirish mumkin."
+        },
+        {
+          "title": "Tabiiy yirik dona",
+          "text": "Donasi taxminan 10 gramm; gibberellin va halqalash talab qilmaydi."
+        },
+        {
+          "title": "Ichki bozorda eng yuqori narx",
+          "text": "O'zbekiston bozorida o'z o'rnini topgan — hozir eng qimmat sotilayotgan navlardan."
+        }
+      ]
+    },
+    "gallery": {
+      "alt1": "Avatar shingili tokda — to'q ko'k-qora barmoqsimon donalar",
+      "alt2": "Avatar shingili yaqin planda — cho'zinchoq to'q ko'k-qora donalar",
+      "alt3": "Avatar uzumi yaqin planda — cho'zinchoq barmoqsimon donalar",
+      "alt4": "Avatar shingillari tok to'sinida osilib turibdi"
+    },
+    "faq": {
+      "title": "Ko'p beriladigan savollar",
+      "items": [
+        {
+          "q": "Avatar qachon pishadi?",
+          "a": "Avgust oyida."
+        },
+        {
+          "q": "Avatar donasi qanday?",
+          "a": "Donasi cho'zinchoq, naysimon, uchi botiq; taxminan 10 gramm. Gibberellin va halqalash talab qilmaydi."
+        },
+        {
+          "q": "Shirinligi qancha?",
+          "a": "Shakari 18–24 % (Brix) — oddiy qora uzumlardan shirinroq."
+        },
+        {
+          "q": "Hosildorligi va shingil og'irligi qancha?",
+          "a": "Hosildorlik 25–30 t/ga, shingil 650 g – 1 kg."
+        },
+        {
+          "q": "Asosiy bozori qaysi?",
+          "a": "O'zbekiston ichki bozori, premium segment."
+        }
+      ]
+    },
+    "formTitle": "Avatar ko'chatiga so'rov qoldiring",
     "stickyBar": {
       "call": "Qo'ng'iroq",
       "telegram": "Telegram",

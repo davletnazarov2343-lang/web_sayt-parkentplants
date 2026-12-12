@@ -27,6 +27,8 @@ export type GrapeVariety = {
   highlight?: "best-seller" | "new" | "limited";
   /** Tartib raqami */
   order: number;
+  /** Nav lendingi (locale prefiksisiz yo'l, masalan "/avatar") */
+  landingHref?: string;
 };
 
 export const GRAPE_VARIETIES: GrapeVariety[] = [
@@ -40,6 +42,7 @@ export const GRAPE_VARIETIES: GrapeVariety[] = [
     availableNow: true,
     highlight: "new",
     order: 1,
+    landingHref: "/avatar",
   },
   {
     slug: "crimson",
@@ -51,6 +54,7 @@ export const GRAPE_VARIETIES: GrapeVariety[] = [
     availableNow: true,
     highlight: "best-seller",
     order: 2,
+    landingHref: "/crimson-seedless",
   },
   {
     slug: "autumn-royal",
@@ -61,6 +65,7 @@ export const GRAPE_VARIETIES: GrapeVariety[] = [
     priceUzs: 30000,
     availableNow: true,
     order: 3,
+    landingHref: "/autumn-royal",
   },
 ];
 

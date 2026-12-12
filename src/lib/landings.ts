@@ -15,11 +15,16 @@ import { LOCALES } from "@/lib/constants";
 import type { FruitTypeKey } from "@/lib/leads/schema";
 
 export type LandingSlug =
+  | "autumn-royal"
+  | "avatar"
   | "black-splendor"
+  | "crimson-seedless"
   | "devil-gala"
   | "golden-delicious"
   | "granny-smith"
   | "pink-lady"
+  | "princess"
+  | "red-globe"
   | "sweet-aryana";
 
 /** Hero video (ovozsiz, loop). Poster — video'ning birinchi kadriga mos rasm. */
@@ -91,6 +96,11 @@ export type VarietyLandingConfig = {
    * bo'lishi shart. Berilmasa — bo'lim chiqmaydi (eski ko'rinish).
    */
   facts?: boolean;
+  /**
+   * "Eslatma" (halol ogohlantirish) bo'limi. Standart `true`; `false` — bo'lim
+   * chiqmaydi (tarjimada `warning` shart emas).
+   */
+  warning?: boolean;
   /** "Kim uchun" bo'limi. Standart `true`; `false` — bo'lim chiqmaydi (tarjimada `audience` shart emas). */
   audience?: boolean;
   /**
@@ -255,6 +265,90 @@ export const VARIETY_LANDINGS: Record<LandingSlug, VarietyLandingConfig> = {
     ],
     defaultFruitTypes: ["cherry"],
   },
+  "crimson-seedless": {
+    slug: "crimson-seedless",
+    namespace: "crimsonSeedlessPage",
+    images: {
+      hero: "/images/crimson-seedless/hero.jpg",
+      cluster: "/images/crimson-seedless/cluster.jpg",
+      closeup: "/images/crimson-seedless/closeup.jpg",
+    },
+    extraGallery: ["/images/crimson-seedless/extra1.jpg"],
+    ogImage: { width: 900, height: 1000 },
+    leadSource: "crimson-seedless-lending",
+    viewEvent: "view_crimson_seedless",
+    audience: false,
+    facts: false,
+    warning: false,
+    stickyBar: true,
+  },
+  "red-globe": {
+    slug: "red-globe",
+    namespace: "redGlobePage",
+    images: {
+      hero: "/images/red-globe/hero.jpg",
+      cluster: "/images/red-globe/cluster.jpg",
+      closeup: "/images/red-globe/closeup.jpg",
+    },
+    ogImage: { width: 900, height: 1000 },
+    leadSource: "red-globe-lending",
+    viewEvent: "view_red_globe",
+    audience: false,
+    facts: false,
+    warning: false,
+    stickyBar: true,
+  },
+  "autumn-royal": {
+    slug: "autumn-royal",
+    namespace: "autumnRoyalPage",
+    images: {
+      hero: "/images/autumn-royal/hero.jpg",
+      cluster: "/images/autumn-royal/cluster.jpg",
+      closeup: "/images/autumn-royal/closeup.jpg",
+    },
+    extraGallery: ["/images/autumn-royal/extra1.jpg"],
+    ogImage: { width: 900, height: 1000 },
+    leadSource: "autumn-royal-lending",
+    viewEvent: "view_autumn_royal",
+    audience: false,
+    facts: false,
+    warning: false,
+    stickyBar: true,
+  },
+  "princess": {
+    slug: "princess",
+    namespace: "princessPage",
+    images: {
+      hero: "/images/princess/hero.jpg",
+      cluster: "/images/princess/cluster.jpg",
+      closeup: "/images/princess/closeup.jpg",
+    },
+    extraGallery: ["/images/princess/extra1.jpg"],
+    ogImage: { width: 900, height: 1000 },
+    leadSource: "princess-lending",
+    viewEvent: "view_princess",
+    audience: false,
+    facts: false,
+    warning: false,
+    stickyBar: true,
+  },
+  "avatar": {
+    slug: "avatar",
+    namespace: "avatarPage",
+    images: {
+      hero: "/images/avatar/hero.jpg",
+      cluster: "/images/avatar/cluster.jpg",
+      closeup: "/images/avatar/closeup.jpg",
+    },
+    extraGallery: ["/images/avatar/extra1.jpg"],
+    ogImage: { width: 900, height: 1000 },
+    leadSource: "avatar-lending",
+    viewEvent: "view_avatar",
+    audience: false,
+    facts: false,
+    warning: false,
+    stickyBar: true,
+  },
 };
 
 /**
@@ -279,6 +373,36 @@ export type FeaturedLanding = {
 };
 
 export const FEATURED_LANDINGS: ReadonlyArray<FeaturedLanding> = [
+  {
+    slug: "crimson-seedless",
+    href: "/crimson-seedless",
+    image: VARIETY_LANDINGS["crimson-seedless"].images.hero,
+    accent: "rose",
+  },
+  {
+    slug: "red-globe",
+    href: "/red-globe",
+    image: VARIETY_LANDINGS["red-globe"].images.hero,
+    accent: "red",
+  },
+  {
+    slug: "autumn-royal",
+    href: "/autumn-royal",
+    image: VARIETY_LANDINGS["autumn-royal"].images.hero,
+    accent: "purple",
+  },
+  {
+    slug: "princess",
+    href: "/princess",
+    image: VARIETY_LANDINGS["princess"].images.hero,
+    accent: "green",
+  },
+  {
+    slug: "avatar",
+    href: "/avatar",
+    image: VARIETY_LANDINGS["avatar"].images.hero,
+    accent: "purple",
+  },
   {
     slug: "golden-delicious",
     href: "/golden-delicious",
@@ -334,6 +458,11 @@ export const LANDING_CATEGORY: Record<LandingSlug, string> = {
   "golden-delicious": "olma-kochati",
   "sweet-aryana": "gilos-kochati",
   "black-splendor": "olxori-kochati",
+  "crimson-seedless": "uzum-kochati",
+  "red-globe": "uzum-kochati",
+  "autumn-royal": "uzum-kochati",
+  princess: "uzum-kochati",
+  avatar: "uzum-kochati",
 };
 
 /** Berilgan kategoriyaga tegishli lendinglar (FEATURED_LANDINGS tartibida) */
