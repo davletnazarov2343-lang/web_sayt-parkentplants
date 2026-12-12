@@ -570,7 +570,7 @@ export async function VarietyLanding({
 
     </>
   );
-  const warningBlock = (
+  const warningBlock = config.warning === false ? null : (
     <>
           {/* 5. Halol ogohlantirish */}
           <section

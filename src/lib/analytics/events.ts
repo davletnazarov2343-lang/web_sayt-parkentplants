@@ -87,6 +87,31 @@ const EVENT_MAP: Record<
     ga: "view_item",
     ym: "view_sweet_aryana",
   },
+  view_crimson_seedless: {
+    fbq: "ViewContent",
+    ga: "view_item",
+    ym: "view_crimson_seedless",
+  },
+  view_red_globe: {
+    fbq: "ViewContent",
+    ga: "view_item",
+    ym: "view_red_globe",
+  },
+  view_autumn_royal: {
+    fbq: "ViewContent",
+    ga: "view_item",
+    ym: "view_autumn_royal",
+  },
+  view_princess: {
+    fbq: "ViewContent",
+    ga: "view_item",
+    ym: "view_princess",
+  },
+  view_avatar: {
+    fbq: "ViewContent",
+    ga: "view_item",
+    ym: "view_avatar",
+  },
   // Maqola ochildi (params: { slug }) — ViewTracker orqali
   view_article: { fbq: "ViewContent", ga: "view_item", ym: "view_article" },
   // Video player — Shuhrat aka videosi ko'rildi

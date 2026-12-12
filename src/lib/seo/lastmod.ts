@@ -33,6 +33,11 @@ export const PAGE_LASTMOD: Record<string, string> = {
   "/granny-smith": "2026-10-29",
   "/devil-gala": "2026-10-29",
   "/black-splendor": "2026-10-29",
+  "/crimson-seedless": "2026-12-12", // yangi lending
+  "/red-globe": "2026-12-12", // yangi lending
+  "/autumn-royal": "2026-12-12", // yangi lending
+  "/princess": "2026-12-12", // yangi lending
+  "/avatar": "2026-12-12", // yangi lending
 };
 
 /** Ko'chat kategoriyalari (/kochatlar/<slug>), kalit — slug */
@@ -44,7 +49,7 @@ export const CATEGORY_LASTMOD: Record<string, string> = {
   "orik-kochati": "2026-10-29", // sarlavha + maqola havolasi
   "olxori-kochati": "2026-10-29", // sarlavha + ichki havolalar (Black Splendor)
   "nok-kochati": "2026-10-29", // sarlavha + maqola havolasi
-  "uzum-kochati": "2026-10-29", // title/H1/description Faza 1 matnlarida o'zgargan
+  "uzum-kochati": "2026-12-12", // 5 ta yangi nav lendingi kartalari + nav kartalariga havola
   "bodom-kochati": "2026-10-29", // sarlavha Faza 0 da o'zgargan
 };
 

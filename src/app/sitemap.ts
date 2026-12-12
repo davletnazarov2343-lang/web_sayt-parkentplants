@@ -74,6 +74,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/pink-lady",
     "/golden-delicious",
     "/sweet-aryana",
+    "/crimson-seedless",
+    "/red-globe",
+    "/autumn-royal",
+    "/princess",
+    "/avatar",
   ];
   // Ro'yxat sahifalari ichidagi eng yangi elementning sanasini oladi
   const listLastmod: Record<string, Date> = {
